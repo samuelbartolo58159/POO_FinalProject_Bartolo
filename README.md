@@ -1,5 +1,5 @@
 # POO_FinalProject_Bartolo
-POO final project: Event Ticketing System por: Samuel Bartolo Ospina.
+POO final project: Event Ticketing System por: Samuel Bartolo Ospina 58159.
 
 Descripción:
 el proyecto trata sobre un código que permite administrar un negocio de organización de eventos, dando la opción a los administradores de añadir, editar o eliminar zonas y eventos que se les sean solicitados, dando diversos datos como su ID, dirección del evento, disponibilidad, precio de entrada, etc.
